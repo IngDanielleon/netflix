@@ -1,13 +1,6 @@
-# 🎬 NetflixBasicNavigation
+# Daniel Hernando León Pimiento
 
 > Repositorio educativo diseñado para la enseñanza de la navegación en aplicaciones Android modernas utilizando **Jetpack Compose Navigation**.
-
----
-
-## 👨‍🏫 Autor
-
-**Mg. Ing. Fabian Enrique Suarez Carvajal**  
-Magíster en Gestión y Aplicación de Desarrollo de Software · Ingeniero de Sistemas · Docente en Desarrollo Móvil
 
 ---
 
@@ -51,18 +44,7 @@ A través de una interfaz inspirada en Netflix, comprenderás cómo estructurar 
 
 ## ▶️ Cómo ejecutar el proyecto
 
-**1. Hacer un fork del repositorio**
-
-- Ir al repositorio original en GitHub
-- Hacer clic en el botón **Fork** (arriba a la derecha)
-
-**2. Clonar tu fork**
-
-```bash
-git clone https://github.com/tu-usuario/NetflixBasicNavigation.git
-```
-
-**3. Abrir en Android Studio y ejecutar** ▶️
+**1. Abrir en Android Studio y ejecutar** ▶️
 
 ---
 
